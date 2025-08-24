@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Campus Event Alert</string>
+    
+    <!-- Navigation -->
+    <string name="events">Events</string>
+    <string name="notifications">Notifications</string>
+    <string name="profile">Profile</string>
+    
+    <!-- Events -->
+    <string name="event_image">Event Image</string>
+    <string name="bookmark_event">Bookmark Event</string>
+    <string name="no_events">No Events Found</string>
+    <string name="no_events_description">There are no events scheduled at the moment. Check back later for updates!</string>
+    <string name="event_details">Event Details</string>
+    <string name="add_to_calendar">Add to Calendar</string>
+    <string name="share_event">Share Event</string>
+    
+    <!-- Event Categories -->
+    <string name="category_seminar">Seminar</string>
+    <string name="category_exam">Exam</string>
+    <string name="category_fest">Fest</string>
+    <string name="category_notice">Important Notice</string>
+    <string name="category_workshop">Workshop</string>
+    <string name="category_conference">Conference</string>
+    <string name="category_sports">Sports</string>
+    <string name="category_cultural">Cultural</string>
+    
+    <!-- Filters -->
+    <string name="filter_all">All</string>
+    <string name="filter_today">Today</string>
+    <string name="filter_this_week">This Week</string>
+    <string name="filter_upcoming">Upcoming</string>
+    <string name="filter_bookmarked">Bookmarked</string>
+    
+    <!-- Notifications -->
+    <string name="notification_settings">Notification Settings</string>
+    <string name="enable_notifications">Enable Notifications</string>
+    <string name="notification_categories">Notification Categories</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="quiet_hours">Quiet Hours</string>
+    <string name="sound_enabled">Sound</string>
+    <string name="vibration_enabled">Vibration</string>
+    <string name="led_enabled">LED Light</string>
+    
+    <!-- Profile -->
+    <string name="user_profile">User Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="loading">Loading…</string>
+    <string name="error_occurred">An error occurred</string>
+    <string name="retry">Retry</string>
+    <string name="refresh">Refresh</string>
+    
+    <!-- Time -->
+    <string name="minutes_before">%d minutes before</string>
+    <string name="hours_before">%d hours before</string>
+    <string name="days_before">%d days before</string>
+    
+    <!-- Actions -->
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_share">Share</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_unbookmark">Remove Bookmark</string>
+    
+    <!-- Messages -->
+    <string name="event_bookmarked">Event bookmarked</string>
+    <string name="event_unbookmarked">Event removed from bookmarks</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="sync_completed">Sync completed</string>
+    <string name="sync_failed">Sync failed</string>
+    
+    <!-- Errors -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_unknown">An unknown error occurred</string>
+    <string name="error_permission_denied">Permission denied</string>
+</resources>
