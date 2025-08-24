@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<string name="app_name">EventAlert</string>
+	<string name="title_seminars">Seminars</string>
+	<string name="title_exams">Exams</string>
+	<string name="title_fests">Fests</string>
+	<string name="title_notices">Notices</string>
+	<string name="events">Events</string>
+	<string name="enable_notifications">Enable notifications</string>
+	<string name="set_reminder">Set reminder</string>
+	<string name="event_details">Event details</string>
+</resources>
