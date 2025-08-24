@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeColor="?attr/colorOutline"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/image_event"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:contentDescription="@string/event_image"
+            android:scaleType="centerCrop"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:src="@drawable/placeholder_event" />
+
+        <TextView
+            android:id="@+id/text_event_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="?attr/textAppearanceSubtitle1"
+            android:textColor="?attr/colorOnSurface"
+            app:layout_constraintEnd_toStartOf="@+id/button_bookmark"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Annual Tech Conference 2024" />
+
+        <TextView
+            android:id="@+id/text_event_description"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textAppearance="?attr/textAppearanceBody2"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:layout_constraintEnd_toStartOf="@+id/button_bookmark"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toBottomOf="@+id/text_event_title"
+            tools:text="Join us for the biggest tech event of the year featuring keynote speakers and workshops" />
+
+        <TextView
+            android:id="@+id/text_event_date_time"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:drawablePadding="4dp"
+            android:textAppearance="?attr/textAppearanceCaption"
+            android:textColor="?attr/colorPrimary"
+            app:drawableStartCompat="@drawable/ic_calendar"
+            app:layout_constraintEnd_toStartOf="@+id/button_bookmark"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toBottomOf="@+id/text_event_description"
+            tools:text="Mar 15, 2024 at 09:00" />
+
+        <TextView
+            android:id="@+id/text_event_location"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:drawablePadding="4dp"
+            android:textAppearance="?attr/textAppearanceCaption"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:drawableStartCompat="@drawable/ic_location"
+            app:layout_constraintEnd_toStartOf="@+id/button_bookmark"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toBottomOf="@+id/text_event_date_time"
+            tools:text="Main Auditorium, Building A" />
+
+        <TextView
+            android:id="@+id/text_event_organizer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:drawablePadding="4dp"
+            android:textAppearance="?attr/textAppearanceCaption"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            app:drawableStartCompat="@drawable/ic_person"
+            app:layout_constraintEnd_toStartOf="@+id/button_bookmark"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toBottomOf="@+id/text_event_location"
+            tools:text="Computer Science Department" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_event_category"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="8dp"
+            android:textAppearance="?attr/textAppearanceCaption"
+            app:chipBackgroundColor="?attr/colorSecondaryContainer"
+            app:layout_constraintStart_toEndOf="@+id/image_event"
+            app:layout_constraintTop_toBottomOf="@+id/text_event_organizer"
+            tools:text="🎓 Seminar" />
+
+        <View
+            android:id="@+id/indicator_important"
+            android:layout_width="4dp"
+            android:layout_height="0dp"
+            android:background="?attr/colorError"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageButton
+            android:id="@+id/button_bookmark"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/bookmark_event"
+            android:src="@drawable/ic_bookmark_outline"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="?attr/colorOnSurfaceVariant" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
